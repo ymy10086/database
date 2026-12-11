@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>员工后台 · 网上书店</title><link rel="stylesheet" th:href="@{/bookstore.css}"></head>
+<body>
+<header><strong>网上书店</strong><nav aria-label="主导航"><a th:href="@{/}">顾客前台</a><a aria-current="page" th:href="@{/admin}">员工后台</a></nav></header>
+<main><h1>员工后台</h1><section><h2>数据库连接</h2><p>运行只读查询，检查当前应用能否连接 MySQL。</p>
+<form method="post" th:action="@{/admin/database-check}"><button type="submit">检查连接</button></form>
+<p class="result" role="status" th:if="${databaseMessage}" th:text="${databaseMessage}"></p></section></main>
+</body></html>

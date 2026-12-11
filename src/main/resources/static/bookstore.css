@@ -1,0 +1,11 @@
+:root { color-scheme: light; font: 16px/1.65 system-ui, sans-serif; color: #24372e; background: #faf8f2; }
+body { margin: 0 auto; max-width: 64rem; padding: 0 clamp(1rem, 5vw, 4rem); }
+header, nav { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+header { justify-content: space-between; padding: 1.5rem 0; border-bottom: 1px solid #b5beb4; }
+a { color: #285741; text-underline-offset: .25em; }
+a[aria-current] { font-weight: 700; }
+main { padding: clamp(2rem, 8vw, 5rem) 0; }
+h1 { font: 600 clamp(2rem, 5vw, 3.6rem)/1.2 Georgia, "Songti SC", SimSun, serif; }
+section { max-width: 36rem; border-left: .25rem solid #547960; padding-left: 1.3rem; }
+button { font: inherit; font-weight: 600; background: #295940; color: white; border: 0; border-radius: .4rem; padding: .55rem 1.1rem; cursor: pointer; }
+.result { padding: .75rem; background: #e7eee5; }
